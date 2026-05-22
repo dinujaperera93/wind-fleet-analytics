@@ -1,0 +1,24 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Large raw source data from Zenodo
+data/raw/Penmanshiel_SCADA_*/
+data/raw/Penmanshiel_Grid_*/
+data/raw/Penmanshiel_PMU_*/
+
+# Reproducible processed outputs
+data/processed/*.csv
+data/processed/*.parquet
+
+# Editor files
+.idea/
+.vscode/
+*.code-workspace
+
+# OS files
+.DS_Store
+Thumbs.db

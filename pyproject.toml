@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.backends.legacy:build"
+
+[project]
+name = "penmanshiel-eda"
+version = "0.1.0"
+description = "EDA pipeline for Penmanshiel wind farm SCADA data (Zenodo 5946808)"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy>=1.26",
+    "pandas>=2.2",
+    "matplotlib>=3.9",
+    "seaborn>=0.13",
+    "openpyxl>=3.1",
+    "pyarrow>=15.0",
+    "scikit-learn>=1.4",
+    "jupyter>=1.1",
+    "nbconvert>=7.0",
+    "jupytext>=1.16",
+]
+
+[project.scripts]
+run-pipeline = "main:__main__"
+
+[tool.jupytext]
+formats = "py:percent,notebooks//ipynb"
